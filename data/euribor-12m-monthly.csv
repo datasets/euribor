@@ -153,3 +153,5 @@ date,rate,maturity_level,granularity
 2026-08-03,2.939,12m,monthly
 2026-09-01,3.029,12m,monthly
 2026-10-01,3.303,12m,monthly
+2026-11-02,3.304,12m,monthly
+2026-12-01,3.324,12m,monthly

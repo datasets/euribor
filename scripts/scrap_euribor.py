@@ -139,7 +139,7 @@ def order_by_date():
     for file in data:
         file_path = f'data/{file}'
         df = pd.read_csv(file_path)
-        df['date'] = pd.to_datetime(df['date'], format='%Y-%d-%m')
+        df['date'] = pd.to_datetime(df['date'], format='%Y-%m-%d')
         df.sort_values(by='date', inplace=True)
         df.to_csv(file_path, index=False)
 
