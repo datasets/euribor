@@ -1,7 +1,11 @@
 {
-  "upkeep": {"mode": "living", "refresh": "monthly", "workflow": ".github/workflows/actions.yml"},
+  "upkeep": {
+    "mode": "living",
+    "refresh": "monthly",
+    "workflow": ".github/workflows/actions.yml"
+  },
   "name": "euribor",
-  "title": "The Euribor Benchmark Rates",
+  "title": "Euribor Interest Rates",
   "version": "0.1.0",
   "licenses": [
     {
@@ -537,7 +541,107 @@
       "encoding": "utf-8"
     }
   ],
-  "description": "The Euribor Benchmark rates by year and granularity",
+  "description": "The three-month Euribor, the rate behind many euro-area mortgages and loans, was below zero for seven years until 2022, then rose to about 4% by the end of 2023. Monthly Euribor rates, the interest rates at which big European banks lend to each other, for terms from one week to a year, since 1999, from the European Money Markets Institute.",
   "repository": "git://github.com/ThomasG77/euribor.git",
-  "collection": "economic-data"
+  "collection": "economic-data",
+  "views": [
+    {
+      "name": "three-month",
+      "title": "Euribor was below zero for seven years, then jumped to 4% in 2023",
+      "description": "Three-month Euribor, first working day of each month, percent.",
+      "resourceName": "euribor-3m-monthly",
+      "specType": "plot",
+      "spec": {
+        "dateFields": [
+          "date"
+        ],
+        "height": 380,
+        "marginLeft": 48,
+        "x": {
+          "label": null
+        },
+        "y": {
+          "grid": true,
+          "label": "Three-month Euribor (%)",
+          "domain": [
+            -1,
+            6
+          ]
+        },
+        "marks": [
+          {
+            "type": "ruleY",
+            "staticData": [
+              {
+                "v": 0
+              }
+            ],
+            "y": "v",
+            "stroke": "#8b929d",
+            "tip": false
+          },
+          {
+            "type": "line",
+            "x": "date",
+            "y": "rate",
+            "stroke": "#111827",
+            "tip": true,
+            "filter": [
+              {
+                "field": "rate",
+                "notNull": true
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "date": "2008-10-01",
+                "v": 5.291,
+                "label": "5.3% in Oct 2008"
+              }
+            ],
+            "x": "date",
+            "y": "v",
+            "text": "label",
+            "textAnchor": "start",
+            "dx": 8,
+            "dy": -2
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "date": "2018-09-01",
+                "v": -0.6,
+                "label": "Below zero, 2015–2022"
+              }
+            ],
+            "x": "date",
+            "y": "v",
+            "text": "label",
+            "textAnchor": "middle",
+            "dy": 14
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "date": "2023-12-01",
+                "v": 3.96,
+                "label": "4% in Dec 2023"
+              }
+            ],
+            "x": "date",
+            "y": "v",
+            "text": "label",
+            "textAnchor": "end",
+            "dx": -8,
+            "dy": -4
+          }
+        ]
+      }
+    }
+  ]
 }
