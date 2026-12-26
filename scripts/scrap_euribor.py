@@ -109,7 +109,9 @@ def get_data():
                 # Ensure month and day are two digits by formatting
                 dates[i] = f"{dates[i][2]}-{int(dates[i][1]):02d}-{int(dates[i][0]):02d}"
                 
-            for granularity, level in zip(header, values):
+            # One file per maturity. Loop over the header only: pairing it with the monthly rows
+            # dropped every maturity after the 12th (10, 11 and 12 months until 2013).
+            for granularity in header:
                 if 'm' in granularity:
                     level = 'monthly'
                 elif 'w' in granularity:
