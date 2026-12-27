@@ -6,7 +6,7 @@ The three-month Euribor, the rate behind many euro-area mortgages and loans, was
 
 Data is taken from [euribor-rates.eu](https://www.euribor-rates.eu/en/euribor-rates-by-year/), which republishes the rates set by the European Money Markets Institute (EMMI).
 
-EMMI [defines Euribor](https://www.emmi-benchmarks.eu/benchmarks/euribor/) as the rate at which banks in the EU and the European Free Trade Association could borrow wholesale funds in euros without collateral. It now works the rate out from banks' actual deals where there are enough of them. The text below, from euribor-rates.eu, describes the older one, an average of banks' quotes:
+EMMI [defines Euribor](https://www.emmi-benchmarks.eu/benchmarks/euribor/) as the rate at which banks in current and former EU and European Free Trade Association countries could borrow wholesale funds in euros without collateral. It now works the rate out from banks' actual deals where there are enough of them. The text below, from euribor-rates.eu, describes the older one, an average of banks' quotes:
 
 > Euribor is short for Euro Interbank Offered Rate. The Euribor rates are based on the interest rates at which a a panel of European banks borrow funds from one another. In the calculation, the highest and lowest 15% of all the quotes collected are eliminated. The remaining rates will be averaged and rounded to three decimal places. Euribor is determined and published at about 11:00 am each day, Central European Time.
 > When Euribor is being mentioned it is often referred to as THE Euribor, like there’s only 1 Euribor interest rate. This is not correct, since there are in fact 5 different Euribor rates, all with different maturities (until november 1st 2013, there were 15 maturities).
@@ -39,7 +39,7 @@ There are four of them:
 - `granularity` repeats the last part of the file name. Every file, including those marked `weekly`, holds one rate a month: `weekly` there means only that the loan's term is counted in weeks.
 - `maturity_level` express the same information you have in file naming convention. Until November 2013 there were 15 maturities, then 8, and since December 2018 only 5: 1 week and 1, 3, 6 and 12 months. The files for the other maturities stop at those dates.
 
-The oldest data are from January 1999; the two-week and three-week rates start in February 2001.
+The oldest data are from January 1999; the two-week and three-week rates start on 15 October 2001, so October 2001 has two rows in every file, and their rows before that are blank.
 
 ## Preparation
 
