@@ -1,6 +1,6 @@
 [![View on DataHub](https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25)](https://datahub.io/core/euribor)
 
-The three-month Euribor, the rate behind many euro-area mortgages and loans, was below zero for seven years until 2022, then rose to about 4% by the end of 2023. Monthly Euribor rates, what big European banks pay to borrow euros without collateral, for terms from one week to a year, since 1999, from the European Money Markets Institute.
+For seven years, until 2022, European banks that lent to each other got back less than they lent. The three-month Euribor, the rate behind many euro-area mortgages and loans, was below zero, then rose to about 4% by the end of 2023. Monthly Euribor rates, what big European banks pay to borrow euros without collateral, for terms from one week to a year, since 1999, from the European Money Markets Institute.
 
 ## Data
 
